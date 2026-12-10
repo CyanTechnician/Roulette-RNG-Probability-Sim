@@ -30,4 +30,4 @@ Whether you are testing the risk profiles of progressive betting or analyzing th
 Ready to run your own simulations and analyze the math behind roulette strategies? 
 
 Get the latest version from the [Releases](../../releases) page.
-                  
+                   
